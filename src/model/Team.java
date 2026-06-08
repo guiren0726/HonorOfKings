@@ -16,6 +16,9 @@ public class Team {
 			public String getTeamName() {
 				return teamName;
 			}
+			public String getTeamId(){
+				return teamId;
+			}
 			public ArrayList<Player> getPlayers(){
 				return players;
 			}

@@ -47,4 +47,20 @@ public class SearchService {
         }
         return null;
     }
+	public Hero findHeroById(String id){
+			for(Hero hero : dataManager.getHeroes()){
+				if(hero.getHeroId().equals(id)){
+					return hero;
+				}
+			}
+			return null;
+	}
+	public Team findTeamById(String id){
+		for(Team team : dataManager.getTeams()){
+			if(team.getTeamId().equals(id)){
+				return team;
+			}
+		}
+		return null;
+	}
 }
