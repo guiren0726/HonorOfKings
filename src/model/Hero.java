@@ -25,4 +25,19 @@ public class Hero {
 		public HeroType getHeroType() {
 			return herotype;
 		}
+		public String getHeroId(){
+			return heroId;
+		}
+		public int getAttack(){
+			return attack;
+		}
+		public int getDefence(){
+			return defence;
+		}
+		public ArrayList<Equipment> getEquipments(){
+			return equipments;
+		}
+		public void addEquipment(Equipment equipment){
+			equipments.add(equipment);
+		}
 }

@@ -12,4 +12,16 @@ public class Player extends Person{
 				this.winRate = winRate;
 				this.heroes = new ArrayList<>(); 
 			}
+			public int getLevel(){
+				return level;
+			}
+			public double getWinRate(){
+				return winRate;
+			}
+			public ArrayList<Hero> getHeroes(){
+				return heroes;
+			}
+			public void addHero(Hero hero){
+				heroes.add(hero);
+			}
 }
