@@ -2,3 +2,7 @@ bin/
 .classpath
 .project
 .settings/
+node_modules/
+package.json
+package-lock.json
+temp_req.pdf
