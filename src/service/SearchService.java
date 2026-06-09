@@ -1,5 +1,6 @@
 package service;
 
+import java.util.Objects;
 import model.Hero;
 import model.Player;
 import model.Team;
@@ -14,7 +15,7 @@ public class SearchService implements Searchable{
 
     public Player findPlayerById(String id) {
         for (Player player : dataManager.getPlayers()) {
-            if (player.getId().equals(id)) {
+            if (Objects.equals(player.getId(), id)) {
                 return player;
             }
         }
@@ -49,7 +50,7 @@ public class SearchService implements Searchable{
     }
 	public Hero findHeroById(String id){
 			for(Hero hero : dataManager.getHeroes()){
-				if(hero.getHeroId().equals(id)){
+				if(Objects.equals(hero.getHeroId(), id)){
 					return hero;
 				}
 			}
@@ -57,7 +58,7 @@ public class SearchService implements Searchable{
 	}
 	public Team findTeamById(String id){
 		for(Team team : dataManager.getTeams()){
-			if(team.getTeamId().equals(id)){
+			if(Objects.equals(team.getTeamId(), id)){
 				return team;
 			}
 		}
