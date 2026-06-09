@@ -4,7 +4,7 @@ import model.Hero;
 import model.Player;
 import model.Team;
 
-public class SearchService {
+public class SearchService implements Searchable{
 
     private GameDataManager dataManager;
 
@@ -63,4 +63,23 @@ public class SearchService {
 		}
 		return null;
 	}
+    @Override
+public Object searchById(String id) {
+    Player player = findPlayerById(id);
+    if (player != null) {
+        return player;
+    }
+
+    Hero hero = findHeroById(id);
+    if (hero != null) {
+        return hero;
+    }
+
+    Team team = findTeamById(id);
+    if (team != null) {
+        return team;
+    }
+
+    return null;
+}
 }
