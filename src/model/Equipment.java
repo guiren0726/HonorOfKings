@@ -14,7 +14,16 @@ public class Equipment {
 				this.defenceBonus = defenceBonus;
 			}
 			
-			public String getEquipmentName() {
-				return equipmentName;
-			}
+		public String getEquipmentName() {
+			return equipmentName;
+		}
+		public String getEquipmentId() {
+			return equipmentId;
+		}
+		public int getAttackBonus() {
+			return attackBonus;
+		}
+		public int getDefenceBonus() {
+			return defenceBonus;
+		}
 }
