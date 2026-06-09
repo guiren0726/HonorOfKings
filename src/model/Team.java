@@ -76,4 +76,35 @@ public class Team {
 
         return top;
     }
+
+    public int getTotalPlayers() {
+        return players.size();
+    }
+
+    public void displayTeamOverview() {
+
+        System.out.println("========== Team Overview ==========");
+        System.out.println("Team Name: " + teamName);
+        System.out.println("Team ID: " + teamId);
+        System.out.println("Total Players: " + getTotalPlayers());
+        System.out.println("Average Level: " + String.format("%.1f", getAverageLevel()));
+        System.out.println("Average Win Rate: " + String.format("%.1f%%", getAverageWinRate()));
+
+        System.out.println("--- Members ---");
+        for (Player player : players) {
+            System.out.println("  " + player.getName()
+                    + " | Level: " + player.getLevel()
+                    + " | WinRate: " + player.getWinRate() + "%");
+        }
+
+        Player top = getTopPlayer();
+        if (top != null) {
+            System.out.println("--- Top Player ---");
+            System.out.println("  " + top.getName()
+                    + " | Level: " + top.getLevel()
+                    + " | WinRate: " + top.getWinRate() + "%");
+        }
+
+        System.out.println("===================================");
+    }
 }
